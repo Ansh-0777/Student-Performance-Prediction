@@ -41,7 +41,7 @@ the following columns:
 > **To use a real Kaggle dataset**, download one such as ["Student
 > Performance Data Set"](https://www.kaggle.com/) or "Students Performance
 > in Exams," rename columns to match the table above, and drop the file at
-> `data/student_performance.csv` — the rest of the pipeline works unchanged.
+> `data/student_performance.csv` - the rest of the pipeline works unchanged.
 
 ## Project Structure
 
@@ -82,28 +82,28 @@ Student-Performance-Prediction/
 
 ## Machine Learning Pipeline
 
-**Phase 1 — Data Collection:** load the dataset, preview records, inspect schema.
+**Phase 1 - Data Collection:** load the dataset, preview records, inspect schema.
 
-**Phase 2 — Data Cleaning:** drop duplicates, impute missing values
+**Phase 2 - Data Cleaning:** drop duplicates, impute missing values
 (median for numeric, mode for categorical), cap outliers with the IQR rule.
 
-**Phase 3 — EDA:** distribution of marks, attendance vs. marks, study hours
+**Phase 3 - EDA:** distribution of marks, attendance vs. marks, study hours
 vs. marks, and a correlation heatmap (see `images/`).
 
-**Phase 4 — Feature Engineering:** encode `Internet_Access`/`Extra_Classes`
+**Phase 4 - Feature Engineering:** encode `Internet_Access`/`Extra_Classes`
 as binary, `Family_Support` as an ordinal scale, and select the final
 feature set.
 
-**Phase 5 — Model Building:** train and compare three regressors —
+**Phase 5 - Model Building:** train and compare three regressors —
 Linear Regression, Decision Tree Regressor, and Random Forest Regressor.
 
-**Phase 6 — Model Evaluation:** compare MAE, MSE, RMSE, and R² on a held-out
+**Phase 6 - Model Evaluation:** compare MAE, MSE, RMSE, and R² on a held-out
 test set (20%).
 
-**Phase 7 — Prediction:** `src/predict.py` loads the saved model and predicts
+**Phase 7 - Prediction:** `src/predict.py` loads the saved model and predicts
 a score from user-entered values (CLI).
 
-**Phase 8 — Web App:** `app.py` provides an interactive Streamlit UI for the
+**Phase 8 - Web App:** `app.py` provides an interactive Streamlit UI for the
 same prediction flow.
 
 ## Results (on the synthetic dataset)
@@ -120,7 +120,7 @@ Linear Regression achieved the highest R² and lowest error on the test set —
 it generalizes better than the tree-based models, which tend to overfit on a
 dataset of this size when relationships are mostly linear. On a real Kaggle
 dataset, re-run `train_model.py`; if relationships are more non-linear, the
-Random Forest Regressor may outperform Linear Regression instead — the script
+Random Forest Regressor may outperform Linear Regression instead - the script
 automatically selects whichever model scores highest on R².
 
 ## How to Run
