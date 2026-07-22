@@ -116,11 +116,11 @@ same prediction flow.
 
 **Why Linear Regression was selected:** the target in this dataset was
 generated as a largely additive, linear combination of the features, so
-Linear Regression achieved the highest R² and lowest error on the test set —
+Linear Regression achieved the highest R² and lowest error on the test set
 it generalizes better than the tree-based models, which tend to overfit on a
 dataset of this size when relationships are mostly linear. On a real Kaggle
 dataset, re-run `train_model.py`; if relationships are more non-linear, the
-Random Forest Regressor may outperform Linear Regression instead - the script
+Random Forest Regressor may outperform Linear Regression instead the script
 automatically selects whichever model scores highest on R².
 
 ## How to Run
